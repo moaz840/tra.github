@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حجز التزكرة</title>
+    <link rel="stylesheet" href="tect.css">
+  
+</head>
+<body>
+    <h1>حجز التذكرة</h1>
+    <section>
+    <div class="bb">
+    <img src="download (10).jpg" alt="">
+    <h3>رحلة مكة / السعودية</h3>
+    <p>معاد اقلاع الطائرة الساعة <mark>8.30PM</mark></p>
+    <button>Get naw</button>
+    </div>
+    <div class="ss">
+        <img src="download (11).jpg" alt="">
+        <h3> رحلة هامبورج /ألمانيا</h3>
+        <p>القلاع الساعة <br><mark>10.30 PM</mark></p>
+        <button>Get naw</button>
+    </div>
+    <div > 
+        <img src="images (7).jpg" alt="">
+        
+        <h3>رحلة اسطمبول/تركيا</h3>
+        <p>اقلاع الطائرة في تمام الساعة <br><mark>4.45 AM</mark></p>
+        <button>Get naw</button>
+    </div>
+        </section>
+    <fieldset>
+        <form action="https://t.me/+rkZ-ddKhgNY1N2Rk" target="_blank" class="tect">
+
+      
+        <label for="your name" > اسمك ثلاثي</label><br>
+        <input type="text" placeholder="your name"><br>
+
+        <label for=" 1234">رقم تيلفون</label><br>
+        <input type="tel"><br>
+        <label for="mutch people"> عدد الأشخاص</label><br>
+        <br>
+        <input type="number"><br>
+        <label for="">تاريخ ميلادك</label><br>
+        <input type="month"><br>
+          <label for="">ميعاد الساعه</label><br>
+        <input type="time"><br>
+         <button>حجز لأن</button>
+    </form>
+    </fieldset>
+   
+<body>
+
+  <div class="container">
+    <h3>إرسال رسالة عبر واتساب</h3>
+    <textarea id="messageInput" placeholder="اكتب كلامك هنا..."></textarea>
+    <button onclick="sendToWhatsApp()">إرسال عبر الواتساب</button>
+  </div> */
+
+  <script>
+    function sendToWhatsApp() {
+       const phoneNumber = "201206380288"; 
+      
+      const message = document.getElementById("messageInput").value;
+      
+
+      if (!message.trim()) {
+        alert("برجاء كتابة نص أولاً!");
+        return;
+      }
+
+      // تحويل النص لتنسيق يفهمه الـ URL (لحل مشكلة المسافات والسطور الجديدة)
+      const encodedMessage = encodeURIComponent(message);
+
+      // فتح رابط الواتساب المباشر في تبويب جديد
+      const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodedMessage}`;
+      
+      window.open(whatsappUrl, '_blank');
+    }
+  </script>
+
+
+</body>
+</html>

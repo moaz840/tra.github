@@ -1,0 +1,284 @@
+*{
+    margin: 0;
+    padding: 0%;
+   
+    background-repeat: no-repeat;
+    box-sizing: border-box;
+}
+body{
+    background-color: #241d1d;
+}
+section{
+    display:flex;
+    justify-content: space-between;
+    
+    align-items: center;
+    border-radius: 20px;
+    animation-name: e;
+    animation-fill-mode:forwards;
+    animation-duration: 20s;
+    animation-timing-function: 1s;
+    animation-delay: 2s;
+    animation-trigger: inherit;
+    animation-iteration-count:infinite;
+    
+    
+}
+@keyframes e{
+    0%{
+    
+    
+        background-color: rgb(224, 12, 12);
+        width: 100%;
+    }
+    25%{
+        
+        
+        background-color: rgb(31, 163, 5);
+        width: 100%;
+    }
+    50%{
+        
+        
+        background-color: rgb(159, 161, 5);
+        width: 100%;
+    }
+    75%{
+        
+        color: rgb(230, 16, 212);
+        width: 100%;
+    }
+    100%{
+        
+        background-color: aliceblue;
+        width: 100%;
+    }
+}
+.bb{
+    box-sizing: border-box;
+   background-color: rgb(255, 255, 255);
+    border-radius: 30px;
+    padding: 20px;
+    width: 300px;
+    transition: .7s;
+    margin: 70px;
+    transform: scale3d(15deg);
+    filter: drop-shadow(1px 1px 20px blue);
+}    
+.bb :hover{
+  
+  transition: .7s;
+  box-sizing: border-box;
+  filter: drop-shadow(1px 1px 20px rgb(86, 1, 88));
+
+}
+
+
+.bb img{
+    border-radius: 20px;
+    box-sizing: border-box;
+    padding: 0;
+    
+
+    top: 0px;
+     filter: drop-shadow(0px,2px blue);
+
+}
+.bb h3{
+    text-align: center;
+    color: blueviolet;
+}
+.bb p{
+    color: blue;
+    font-size: x-large;
+    text-align: center;
+    padding: 10px;
+    
+}
+.bb mark{
+    color: rgb(81, 255, 0);
+    background: none;
+}
+.bb button{
+    font-size: 20px;
+    width: 250px;
+    background-color: blueviolet;
+    border-radius: 30px;
+    box-shadow: 3px 3px #241d1d;
+    transition: .7s;
+    text-align: center;
+
+}
+.bb button:hover{
+    background-color: greenyellow;
+    font-size: 30px;
+    transition: .8s;
+}
+.ss{
+    padding: px;
+    border-radius: 20px;
+    box-sizing: border-box;
+    box-shadow: 0px 0px blue;
+    background-color: #ffffff; 
+    filter: drop-shadow(1px 1px 20px blue);
+    transition: .7s;
+}
+
+
+.ss :hover{
+    transition: .8s;
+   
+    filter: drop-shadow(1px 1px 20px rgb(25, 110, 4));
+}
+.ss img{
+    border-radius: 20px; 
+    box-sizing: border-box;
+    padding: 10px;
+    width: 300px;
+    margin: 10px;
+
+}
+.ss h3{
+   text-align: center;
+   color: blueviolet;
+
+}
+.ss mark{
+    color: red;
+    background: none;
+    
+}
+.ss p{
+    text-align: center;
+    font-size:x-large;
+    padding: 10px;
+    color: rgb(39, 19, 218);
+}
+.ss button{
+    width: 260px;
+    border-radius: 20px;
+    text-align: center;
+    margin: 20px;
+    background-color: green;
+    font-size:x-large;
+    box-shadow: 3px 5px black;
+    transition: .8s;
+
+}
+.ss button:hover{
+    background-color: red;
+    color: #faf6f6;
+    font-size: 30px;
+}
+h1{
+    text-align: center;
+    color: cornflowerblue;
+}
+div{
+    border-radius: 20px;
+    box-sizing: border-box;
+    background-color: #ffffff;
+    padding: 10px;
+    margin: 50px;
+    justify-content: flex-end;
+        filter: drop-shadow(1px 1px 20px rgb(233, 10, 10));
+    
+
+}
+div :hover{
+    transition: .7s;
+    filter: drop-shadow(1px 1px 20px rgb(233, 10, 10));
+}
+img{
+    border-radius: 20px;
+    padding: 10px;
+}
+h3{
+    color:blueviolet;
+    text-align: center;
+}
+ mark{
+    background: none;
+    color:yellow;
+}
+p{
+    color: blue;
+    text-align: center;
+    font-size: x-large;
+}
+button{
+    width: 280px;
+    border-radius: 20px;
+    color: #ffffff;
+    background-color: red;
+    font-size: x-large;
+    align-items: center;
+    margin: 20px;
+    box-shadow: 3px 5px black;
+    transition: .8s;
+}
+button:hover{
+    background-color: rgb(255, 255, 255);
+    color: #fd0000;
+    font-size: 30px;
+}
+fieldset{
+    border: none;
+    align-items: center;
+    background: linear-gradient(blue, rgb(78, 2, 55));
+    border-radius: 20px;
+    justify-self: center;
+    padding: 20px;
+    justify-content: center;
+    align-self: center;
+
+}
+
+
+fieldset input[type="text"], input[type="tel"] , input[type="number"],input[type="month"], input[type="time"]{
+    border-radius: 20px;
+    width: 280px;
+
+    text-align: center;
+    font-size: x-large;
+    align-items: center;
+    width: 280px;
+    border-radius: 20px;
+    justify-content: center;
+    display: table;    
+    filter: drop-shadow(1px 1px 20px rgb(10, 233, 222));
+    color: #241d1d;
+    
+}
+
+fieldset input[type="text"]:hover, input[type="tel"]:hover , input[type="number"]:hover,input[type="month"]:hover, input[type="time"]:hover{
+    filter: drop-shadow(1px 1px 20px rgb(10, 233, 222));
+    font-size: xx-large;
+}
+fieldset button{
+    width: 280px;
+    border-radius: 20px;
+    color: #ffffff;
+    background-color: rgb(0, 255, 0);
+    font-size: x-large;
+    align-items: center;
+    margin: 20px;
+    box-shadow: 3px 5px black;
+    transition: .8s;
+}
+fieldset button:hover{
+    background-color: rgb(255, 255, 255);
+    color: #00fd72;
+    font-size: 30px;
+}
+fieldset label{
+    font-size: x-large;
+    color: chartreuse;
+    text-align: center;
+}
+
+
+fieldset input[type="text"], input[type="tel"] , input[type="number"],input[type="month"], input[type="time"]:hover{
+    filter: drop-shadow(1px 1px 20px rgb(10, 233, 222));
+    font-size: xx-large;
+}
